@@ -1,0 +1,9 @@
+# 3/02/2036
+
+Changed Codename to Tetris
+switched to Erofs
+using foreground uclamp for composer service and allocator
+Tuned zram
+Tuned uclamps for background efficiency
+Fixed 2.4 ghz wifi issue
+
